@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food and Nutrition Blog</title>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Healthy Food and Nutrition Blog</h1>
+        <p>Your guide to healthy eating and better living</p>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a href="#benefits">Benefits of Healthy Food</a> |
+        <a href="#tips">Nutrition Tips</a> |
+        <a href="#video">Healthy Eating Video</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- First Article -->
+        <section id="benefits">
+            <article>
+                <h2>Benefits of Healthy Food</h2>
+                <p>
+                    Eating healthy food helps our body stay strong and active.
+                    Fruits, vegetables, proteins, and whole grains provide important nutrients.
+                </p>
+
+                <!-- Figure with Caption -->
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061"
+                         alt="Healthy food plate"
+                         width="400">
+                    <figcaption>A balanced and nutritious meal.</figcaption>
+                </figure>
+            </article>
+        </section>
+
+        <!-- Second Article -->
+        <section id="tips">
+            <article>
+                <h2>Daily Nutrition Tips</h2>
+                <ul>
+                    <li>Drink plenty of water.</li>
+                    <li>Eat fresh fruits every day.</li>
+                    <li>Avoid too much junk food.</li>
+                    <li>Exercise regularly.</li>
+                </ul>
+
+                <p>
+                    Learn more about nutrition from
+                    :contentReference[oaicite:0]{index=0}.
+                </p>
+            </article>
+        </section>
+
+        <!-- Aside Section -->
+        <aside>
+            <h3>Did You Know?</h3>
+            <p>
+                Carrots are rich in Vitamin A, which is good for eye health.
+            </p>
+        </aside>
+
+        <!-- Embedded Video -->
+        <section id="video">
+            <h2>Healthy Eating Video</h2>
+
+            <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/lXXXygDRyBU"
+                title="Healthy Eating Video"
+                frameborder="0"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Healthy Food Blog | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
